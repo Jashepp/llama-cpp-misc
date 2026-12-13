@@ -1071,6 +1071,7 @@ class ModelBase:
             gguf.MODEL_ARCH.QWEN35,
             gguf.MODEL_ARCH.QWEN35MOE,
             gguf.MODEL_ARCH.QWEN3NEXT,
+            gguf.MODEL_ARCH.QWEN4EXP,
             gguf.MODEL_ARCH.LFM3,
         }
         if self.model_arch not in _HADAMARD_ARCHS:
