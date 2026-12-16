@@ -189,7 +189,7 @@ class __Quant(ABC):
     @classmethod
     def quantize(cls, tensor: np.ndarray | LazyNumpyTensor) -> np.ndarray:
         if not cls.can_quantize(tensor):
-            raise QuantError(f"Can't quantize tensor with shape {tensor.shape} to {cls.qtype.name}")
+            raise QuantError(f"Can't quantize tensor with shape {tensor.shape} to {cls.qtype.name} - no quantize_blocks method defined, or wrong size")
         if isinstance(tensor, LazyNumpyTensor):
             return cls.__quantize_lazy(tensor)
         else:
